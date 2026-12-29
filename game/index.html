@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Call — Curling</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="House Call curling game"></canvas>
+  <div id="toolbar">
+    <button id="new-match" type="button">New match</button>
+    <button id="help-toggle" type="button">How to play</button>
+    <button id="sound-toggle" type="button">Sound: on</button>
+  </div>
+  <section id="help" hidden>
+    <h2>How to play House Call</h2>
+    <p><strong>Aim</strong> with the mouse (← → for fine aim). <strong>Spin:</strong> A / D choose in-turn or out-turn curl — the stone bends late as it slows.</p>
+    <p><strong>Throw:</strong> hold the mouse (or Space) to charge weight, release to deliver. Draw weight stops in the house; takeout weight drives through.</p>
+    <p><strong>Sweep:</strong> while your stone slides, scrub the mouse side to side or hold Space. Sweeping carries the stone farther and holds it straighter — watch the brush trail.</p>
+    <p>Four ends, eight stones each per end. Only the team with the stone closest to the button scores — one point for every stone nearer than the opponent's best. The hammer (last stone) passes to the team that did not score; a blank end keeps the hammer.</p>
+    <p>Strategy: guards in front of the house protect your shot stone, freezes hide behind guards, and the hammer is worth more than a risky steal. Stones that fail to cross the far hog line are removed.</p>
+    <button id="help-close" type="button">Back to the ice</button>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

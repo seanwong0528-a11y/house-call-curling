@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 30%, #173a5e 0%, #0a1c30 55%, #050f1a 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #eaf4ff;
+  display: flex; align-items: center; justify-content: center;
+  padding: 18px;
+}
+#stage { position: relative; width: min(1280px, 100%); }
+canvas {
+  display: block; width: 100%; height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(160,210,255,.25);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#toolbar { display: flex; gap: 10px; justify-content: center; margin-top: 12px; }
+button {
+  background: #12365c; color: #eaf4ff; border: 1px solid #3d74ad;
+  padding: 8px 18px; border-radius: 999px; font-size: 15px; cursor: pointer;
+}
+button:hover { background: #1a4a7a; }
+#help {
+  position: absolute; inset: 60px 220px auto 220px;
+  background: rgba(7, 26, 45, .97); border: 1px solid #3d74ad; border-radius: 16px;
+  padding: 22px 30px; line-height: 1.55; font-size: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6);
+}
+#help h2 { margin-top: 0; }
